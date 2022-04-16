@@ -2,10 +2,6 @@ Go to App Engine in the ecllipse. Click on Create New Project
 
 Go to Google App Engine Standard Java Project Add your Project name.:
 
-![163526513-966c943f-a508-41e6-9e21-a4ec80010c3e](https://user-images.githubusercontent.com/100237246/163684676-7149a581-abc1-4cc7-9323-fabcf4c09c4e.png)
-
-Check Create as Maven Project.
-
 ![163526876-ca5b15a1-6297-4ac6-97b1-000f0e27c59b](https://user-images.githubusercontent.com/100237246/163684702-18946046-7622-4118-87f9-3a583eec6716.png)
 
 Add The Dependnceies:
